@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "persistent=true": {"model":""},
+    "persistent=false,distance=1": {"model":""},
+    "persistent=false,distance=2": {"model":""},
+    "persistent=false,distance=3": {"model":""},
+    "persistent=false,distance=4": {"model":""},
+    "persistent=false,distance=5": {"model":""},
+    "persistent=false,distance=6": {"model":""},
+    "persistent=false,distance=7": {"model":"minecraft:block/acacia_leaves"}
+  }
+}
