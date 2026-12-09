@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "persistent=false": {
+      "model": "minecraft:block/spruce_leaves"
+    },
+    "persistent=true": {
+      "model": ""
+    }
+  }
+}

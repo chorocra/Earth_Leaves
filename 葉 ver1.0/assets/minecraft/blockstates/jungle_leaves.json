@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "persistent=false": {
+      "model": "minecraft:block/jungle_leaves"
+    },
+    "persistent=true": {
+      "model": "minecraft:block/building_leaves"
+    }
+  }
+}

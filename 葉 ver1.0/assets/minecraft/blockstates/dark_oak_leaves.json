@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "persistent=false": {
+      "model": "minecraft:block/dark_oak_leaves"
+    },
+    "persistent=true": {
+      "model": ""
+    }
+  }
+}

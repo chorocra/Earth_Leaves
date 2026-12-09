@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "persistent=false": {
+      "model": "minecraft:block/flowering_azalea_leaves"
+    },
+    "persistent=true": {
+      "model": ""
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "persistent=false": {
+      "model": "minecraft:block/acacia_leaves"
+    },
+    "persistent=true": {
+      "model": ""
+    }
+  }
+}
