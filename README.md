@@ -1,7 +1,10 @@
+バニラ環境でも適用されます。
+
 ver1.0 自然生成でない葉のテクスチャを変更します。
-<br><img width="1024" height="768" alt="2026-12-09_15 49 01" src="https://github.com/user-attachments/assets/0eac6352-3f05-47dc-abb4-00a58ce63f68" />
-<br>バニラ環境でも適用されます。
-<br>
-<br>ver2.0 原木にくっついている葉のテクスチャも変更
-<br>
-<img width="1440" height="810" alt="2026-12-09_15 53 49" src="https://github.com/user-attachments/assets/aa4c5f0d-e047-4784-b033-d9f92e22ac99" />
+
+<img width="288" height="162" alt="2026-12-09_16 10 31" src="https://github.com/user-attachments/assets/41bc73f2-b208-410e-8f2e-f66d44b8d7c7" />
+
+ver2.0 原木にくっついている葉のテクスチャも変更
+
+<img width="288" height="162" alt="2026-12-09_16 10 17" src="https://github.com/user-attachments/assets/fe5551f6-475d-47ef-a1b1-cebd960ad988" />
+
